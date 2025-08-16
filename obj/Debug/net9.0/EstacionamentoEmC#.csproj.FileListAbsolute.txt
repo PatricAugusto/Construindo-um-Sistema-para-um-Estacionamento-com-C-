@@ -1,0 +1,14 @@
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\bin\Debug\net9.0\EstacionamentoEmC#.exe
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\bin\Debug\net9.0\EstacionamentoEmC#.deps.json
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\bin\Debug\net9.0\EstacionamentoEmC#.runtimeconfig.json
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\bin\Debug\net9.0\EstacionamentoEmC#.dll
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\bin\Debug\net9.0\EstacionamentoEmC#.pdb
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.AssemblyInfoInputs.cache
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.AssemblyInfo.cs
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.csproj.CoreCompileInputs.cache
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.dll
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\refint\EstacionamentoEmC#.dll
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.pdb
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\EstacionamentoEmC#.genruntimeconfig.cache
+D:\Projetos\Construindo um Sistema para um Estacionamento com C#\EstacionamentoEmC#\obj\Debug\net9.0\ref\EstacionamentoEmC#.dll
